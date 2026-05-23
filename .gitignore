@@ -1,0 +1,53 @@
+﻿# ====================================================================
+# Unreal Engine Core Ignores
+# ====================================================================
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Ignore the automatically generated project files
+[Dd]ebug/
+*.epic
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.idb
+*.pdb
+*.ilk
+*.aps
+*.ncb
+
+# Ignore crash reports and auto-saves
+Saved/*
+Intermediate/*
+
+# ====================================================================
+# JetBrains Rider & IDE Ignores
+# ====================================================================
+.idea/
+.vs/
+.vscode/
+
+# Rider-specific local user choices and caches
+*.sln.DotSettings.user
+
+# ====================================================================
+# Source Code & Build Tool Artifacts
+# ====================================================================
+# Ignore compiler outputs if you have standalone source plugins
+*.obj
+*.lib
+*.dll
+*.dylib
+*.so
+
+# ====================================================================
+# OS & System Trash
+# ====================================================================
+.DS_Store
+Thumbs.db
